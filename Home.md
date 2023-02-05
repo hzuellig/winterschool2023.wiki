@@ -12,3 +12,4 @@ Hier findet ihr ergänzende Unterlagen und Links zu den Inputs.
 * <a href="https://github.com/hzuellig/winterschool2023/wiki/Export">Export als SVG</a>
 * <a href="https://github.com/hzuellig/winterschool2023/wiki/Methoden">Didaktische Methoden</a>
 * <a href="https://github.com/hzuellig/winterschool2023/wiki/Showcase">Showcase Schüler- und Studierenden Arbeiten</a>
+
