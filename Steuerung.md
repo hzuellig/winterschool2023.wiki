@@ -3,7 +3,7 @@ Steuerung und Interaktion machen einen grossen Teil der Faszination von Creative
 Sound, Musik, Stimme erweitern die Möglichkeiten der Interaktion über Maus, Bedienung von Steuerungselementen und Scrollen. <br/>
 
 Wir benutzen als Beispiel das Mikrofon als Input und verwenden die Lautstärke als Parameter für den Sketch (Grösse, Tempo, Transparenz, Farbkanal, etc.) <br/>
-p5.js hat eine eigene Sound Library: https://p5js.org/reference/#/libraries/p5.sound zu der es viele Beispiele gibt. Da die Verwendung nicht so sauber gekapselt ist, arbeiten wir hier mit einer Klasse, die Hanna Züllig erstellt hat und die direkt auf JavaScript Funktionen zugreift.
+p5.js hat eine eigene Sound Library: https://p5js.org/reference/#/libraries/p5.sound zu der es viele Beispiele gibt. Da die Verwendung nicht so sauber gekapselt und auf gewissen Browsern fehlerhaft ist (*), arbeiten wir hier mit einer Klasse, die Hanna Züllig erstellt hat und die direkt auf JavaScript Funktionen zugreift.
 
 
 <br/>
@@ -62,6 +62,12 @@ Kombination von Transformationen und Black Box Audio Output. <br/><br/>
 
 Beispiel, Manipulation der Drehung über die Lautstärke: https://editor.p5js.org/hzuellig/sketches/v0e7Fw5Lv
 <br/>
+https://editor.p5js.org/hzuellig/sketches/Lcndw9vTz
+<br/>
 
 **Erweitert**
 http://www.see-this-sound.at/kompendium/text/35/2.html
+
+<br/><br/>
+(*) https://p5js.org/examples/sound-mic-input.html
+Das Beispiel läuft nicht auf Safari
