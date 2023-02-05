@@ -25,10 +25,15 @@ Pair Programming (PP) ist eine Methode, bei der zwei Personen Seite an Seite arb
 
 *** 
 ## Unplugged 
+https://mia.phsz.ch/Informatikdidaktik/InformatikOhneStrom
 
 *** 
-## Reverse Engineering
+## Hacking, Tinkering (Methoden aus der Making Bewegung)
+Lernen aus Tüfteln, Gestalten, Ausprobieren<br/>
+Do-it-yourself Bewegung<br/>
+Entwicklungspsychologe Jean Piaget, Seymour Papert<br/>
+<a href="https://www.fhsg.ch/fileadmin/Dateiliste/3_forschung_dienstleistung/institute/idee/10_Publikationen/Chance-Makerspace-Ingold-Maurer-Trueby-2019-online.pdf" target="_blank">Buch Chance Makerspace </a>
 
 *** 
 ## Flipped Classroom
-
+Flipped Classroom heißt ein didaktisches Konzept, das Lerninhalte vor der Präsenzveranstaltung in aufbereiteter Form – insbesondere als Video – zur Verfügung stellt und die gemeinsame Zeit im Klassenraum für Praxis und Anwendung nutzt. 
