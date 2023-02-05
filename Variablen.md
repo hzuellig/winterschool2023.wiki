@@ -7,6 +7,11 @@ Der Grafiker <b>Karl Gerstner</b> schreibt in «Programme entwerfen» dazu, <br/
 <img src="images/MorphologischerKasten.png" width="600"><br/>
 Im Creative Coding können diese Aspekte über Variablen abgebildet und variiert werden. <br/><br/>
 
+# Studierendenarbeiten
+* https://digital-nature.netlify.app/
+* https://ninadiem.github.io/creativecoding/01_Projekt_Wetter/index.html
+* https://samiraduddek.github.io/sfgz_creative_coding/Abgabe_Wetter/index.html
+
 # Variablen
 ```js
 let durchmesser; //Deklaration
@@ -83,8 +88,8 @@ console.log(luigisDebt);
 
 ## Zeichenketten zusammenfügen
 ```js
-var name = "Ayda";
-const greeting = "Hello ";
+let name = "Ayda";
+let greeting = "Hello ";
 console.log(greeting + name); // die Bindung verweist auf eine Zeichenkette, deshalb fügt das + die beiden Ketten zusammen, keine arithmetische Operation
 // → Hello Ayda
 ```
@@ -103,14 +108,33 @@ height; //Hoehe der canvas
 Dieser Sketch zeichnet die Ellipse an aktueller Mausposition. Die Variablen `mouseX`,`mouseY` sind Systemvariablen der p5 Library, diese müsst ihr nicht selber deklarieren und auch keine Werte zuweisen. Die Variable `durchmesser` hingegen ist deklariert und bekommt eine Bindung zum Wert 10.
 
 ```js 
-let durchmesser = 10;
+ let durchmesser = 10;
 function setup() {
   createCanvas(400, 400);
   background(240);
 }
 
 function draw() {
+ 
   ellipse(mouseX, mouseY, durchmesser, durchmesser);
+}
+
+function mouseClicked(){
+  durchmesser=durchmesser+1;
+}
+
+```
+
+```js
+let durchmesser=10;
+function setup() {
+  createCanvas(255, 255);
+}
+
+function draw() {
+  durchmesser=mouseY;
+
+  ellipse(mouseX, mouseY,durchmesser,durchmesser );
 }
 
 ```
