@@ -61,9 +61,10 @@ console.log(a); //ergibt die Ausgabe undefined
 ```
 ## Variablennamen
 Variablennamen können aus beliebigen Wörtern bestehen. Ziffern können Teil eines Bindungsnamens sein - catch22 ist beispielsweise ein gültiger Name - aber der Name darf nicht mit einer Ziffer beginnen. Ein Variablenname kann Dollarzeichen ($) oder Unterstriche (_) enthalten, aber keine anderen Satz- oder Sonderzeichen.
+Quelle: https://eloquentjavascript.net/
 
 ## Umgebung
-Die Sammlung der Bindungen und ihrer Werte, die zu einem bestimmten Zeitpunkt existieren, wird als Umgebung bezeichnet. Wenn ein Programm gestartet wird, ist diese Umgebung nicht leer. Sie enthält immer Bindungen, die Teil des Sprachstandards sind, und in den meisten Fällen auch Bindungen, die Möglichkeiten zur Interaktion mit dem umgebenden System bieten. In einem Browser gibt es beispielsweise Funktionen zur Interaktion mit der aktuell geladenen Website und zum Lesen von Maus- und Tastatureingaben. In p5js gibt es beispielsweise diese Variablen, du musst sie nicht selber deklarieren:
+Die Sammlung der Bindungen und ihrer Werte, die zu einem bestimmten Zeitpunkt existieren, wird als Umgebung bezeichnet. Wenn ein Programm gestartet wird, ist diese Umgebung nicht leer. Sie enthält immer Bindungen, die Teil des Sprachstandards sind, und in den meisten Fällen auch Bindungen, die Möglichkeiten zur Interaktion mit dem umgebenden System bieten. In einem Browser gibt es beispielsweise Funktionen zur Interaktion mit der aktuell geladenen Website und zum Lesen von Maus- und Tastatureingaben. In p5js gibt es beispielsweise diese Variablen, du musst sie nicht selber deklarieren: 
 ```js
 //p5.js Systemvariablen
 mouseX; //x Position der Maus
@@ -72,35 +73,46 @@ width; //Breite der canvas
 height; //Hoehe der canvas
 ```
 
-Quelle: https://eloquentjavascript.net/
+Dieser Sketch zeichnet die Ellipse an aktueller Mausposition. Die Variablen `mouseX`,`mouseY` sind Systemvariablen der p5 Library, diese müsst ihr nicht selber deklarieren und auch keine Werte zuweisen. Die Variable `durchmesser` hingegen ist deklariert und bekommt eine Bindung zum Wert 10.
 
-Hier findet ihr Beispielcode einer Anwendung: [Beispiel Variable](https://editor.p5js.org/hzuellig/sketches/WKx2TRLWo)
+```js 
+let durchmesser = 10;
+function setup() {
+  createCanvas(400, 400);
+  background(240);
+}
 
-### Exkurs 
-Vielleicht erinnert ihr euch an Platzhalter aus dem Mathematikunterricht: x + 1 = 5; und dann musste man herausfinden, welchen Wert x hat. Es ist wichtig, zu verstehen, dass Variablen in der Programmierung etwas anderes sind! Eine Variable kann ihren Wert ändern! Ihr haltet einen Wert fest und diesen könnt ihr laufend ändern. Wenn ich schreibe:<br/>
-```js
-let durchmesser = 30;
-durchmesser = durchmesser + 30;
-console.log(durchmesser);
-// → 60
+function draw() {
+  ellipse(mouseX, mouseY, durchmesser, durchmesser);
+}
+
 ```
-So etwas wäre in Mathematik Unsinn. In der Programmierung bedeutet es aber, dass der Wert der Variable `durchmesser `hinterher 60 sein wird. Nach Zeile ist ist er 30 (der Wert 30 wird von links nach rechts in die Variable geschrieben). In Zeile 2 werden zum bisherigen Wert (30) nochmals 30 hinzugezählt (=60). Das Resultat dieser Operation wird wieder in die Variable `durchmesser` links geschrieben. <br/>
 
-# Praxis 
-**Todo:**
-Betrachtet das Beispiel [Beispiel Variable](https://editor.p5js.org/hzuellig/sketches/5nAuvxsGv) 
-* Auf Zeile 10 wird eine Variable deklariert und am Wert 60 festgemacht.
-* Auf Zeile 15 wird diese Variable für die x-Koordinaten der Ellipse verwendet.
-* Auf Zeile 18 wird 60 hinzugezählt. `x+=60;` ist eine Kurzschreibweise für `x=x+60;`
-* Auf Zeile 21 wird diese Variable für die x-Koordinaten der Ellipse verwendet.
-* etc. <br/>
+## Hands-On
 
-Studiert das Beispiel, ändert allenfalls Werte, um den Code zu verstehen.
-Ergänzt das Beispiel mit einer Variable für den Durchmesser der Ellipse.
+Kreiert einen 'Stift', der sich je nach Position in der x und y Achse anders verhaltet. Wofür kannst du `mouseX`, `mouseY` einsetzen? Für Transparenz, Grösse, RGB? <br/><br/>
 
-**Todo:**
-Betrachtet das Beispiel [Beispiel Variable]:
-https://editor.p5js.org/hzuellig/sketches/uGnJAspbm
+Beispiele aus dem Unterricht<br/>
+<img src="images/Odin.png" width="400"> <img src="images/Odin2.png" width="400"><br/>
+<img src="images/img-3.jpg" width="800"><br/>
+<img src="images/Alma.png" width="800"><br/>
 
-Kreiert einen 'Stift', der sich je nach Position in der x und y Achse anders verhaltet. Wofür kannst du `mouseX`, `mouseY` einsetzen? Für Transparenz, Grösse, RGB? 
+### Bilder als png speichern
+Bild über die Taste 's' speichern, der Bildname wird aus einem Zeitstempel generiert.
 
+```js 
+function keyReleased() {
+    if (key == 's' || key == 'S') {
+        let d = new Date();
+        let now = d.getFullYear() + "" + (d.getMonth() + 1) + "" + d.getDate() + "" + (d.getHours() + 1) + "-" + (d.getMinutes() + 1) + "" + (d.getSeconds() + 1) + "-" + frameCount;
+        saveCanvas(now, 'png');
+    }
+}
+```
+
+
+
+**Videos zur Repetition**
+
+* Vorgegebene Variablen: https://tinyurl.com/y3m3gokd
+* Eigene Variablen: https://tinyurl.com/y2xnkyqt

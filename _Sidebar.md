@@ -1,4 +1,6 @@
+* <a href="https://github.com/hzuellig/winterschool2023/wiki/Home">Home</a>
 * <a href="https://github.com/hzuellig/winterschool2023/wiki/Variablen">Variablen</a>
+* <a href="https://github.com/hzuellig/winterschool2023/wiki/Mapping">Mapping</a>
 * <a href="https://github.com/hzuellig/winterschool2023/wiki/Conditions">Bedingungen</a>
 * <a href="https://github.com/hzuellig/winterschool2023/wiki/Transformationen">Transformation des Koordinatensystems </a>
 * <a href="https://github.com/hzuellig/winterschool2023/wiki/Steuerung">Steuerung über Audio</a>

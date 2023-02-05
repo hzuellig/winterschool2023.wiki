@@ -62,3 +62,6 @@ Kombination von Transformationen und Black Box Audio Output. <br/><br/>
 
 Beispiel, Manipulation der Drehung über die Lautstärke: https://editor.p5js.org/hzuellig/sketches/v0e7Fw5Lv
 <br/>
+
+**Erweitert**
+http://www.see-this-sound.at/kompendium/text/35/2.html
