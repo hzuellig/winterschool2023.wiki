@@ -8,6 +8,7 @@ Der Grafiker <b>Karl Gerstner</b> schreibt in «Programme entwerfen» dazu, <br/
 Im Creative Coding können diese Aspekte über Variablen abgebildet und variiert werden. <br/><br/>
 
 # Studierendenarbeiten
+* https://editor.p5js.org/notobler/sketches/GS_IU-42L
 * https://digital-nature.netlify.app/
 * https://ninadiem.github.io/creativecoding/01_Projekt_Wetter/index.html
 * https://samiraduddek.github.io/sfgz_creative_coding/Abgabe_Wetter/index.html
