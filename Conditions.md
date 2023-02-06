@@ -32,9 +32,10 @@ Die Bedingung wird ausgewertet und die Auswertung gibt entweder `true` oder `fal
 Um Bedingungen zu formulieren, gibt es verschiedene Vergleichsoperatoren. Die Gebräuchlichsten sind: <br/>
 `<` Weniger als<br/>
 `<=` Kleiner oder gleich und kleiner als<br/>
-`>=` Grösser oder gleich und grösser als<br/>
 `>` Grösser als<br/>
+`>=` Grösser oder gleich und grösser als<br/>
+`==` Genau gleich <br/>
 `!=` nicht gleich<br/>
-`<` Weniger als
+
 
 
