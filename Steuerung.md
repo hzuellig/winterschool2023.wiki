@@ -8,8 +8,7 @@ p5.js hat eine eigene Sound Library: https://p5js.org/reference/#/libraries/p5.s
 
 <br/>
 
-In der Entwicklung von Software arbeitet man oft mit Black Boxen. Wir programmieren eine Website und bauen auf der Funktion der Netzwerkprotokolle auf, ohne uns um die Transportschichten zu kümmern. Oft arbeitet man mit sogenannten Bibliotheken (libraries), bei denen einen Input und Output interessiert und die genaue Verarbeitung im Inneren überlässt man den Entwickler:innen. Es interessiert als die Dokumentation der Verwendung und nicht die Dokumentation des inneren Aufbaus. <br/>
-Nach dem Informatikdidaktiker Andreas Schwill gehören Black Boxen zum Prinzip der Modularisierung in der Informatik. <br/>
+
 
 ### Praxis
 Wir benutzen im Beispiel eine zusätzliche Klasse `audio.js`, die als Black Box fungiert. Der Input geht über das Mikrofon des Computers und der Output ist eine Zahl zwischen 0 und 255, abhängig von der Lautstärke.
