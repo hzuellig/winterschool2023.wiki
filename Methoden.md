@@ -11,11 +11,16 @@ Das Format ‹Codestafetten› wurde von mir kreiert, um bereits eingeführte Pr
 *** 
 ## Arbeit mit dem Black Box Prinzip 
 Als Black Box bezeichnet man in Kybernetik und Systemtheorie ein (möglicherweise sehr komplexes) System, von welchem im gegebenen Zusammenhang nur das äußere Verhalten betrachtet werden soll. Die innere Struktur mag bekannt sein; solche Kenntnis darf aber nicht benutzt werden (etwa weil ein Nachfolgemodell innen anders gebaut sein darf). Man beschränkt sich bei der Untersuchung und Beschreibung auf die Messung der Input-Output-Beziehungen (EVA-Prinzip).<br/>
-Quelle: https://de.wikipedia.org/wiki/Black_Box_(Systemtheorie)
+Quelle: https://de.wikipedia.org/wiki/Black_Box_(Systemtheorie)<br/><br/>
+
+In der Entwicklung von Software arbeitet man oft mit Black Boxen. Wir programmieren eine Website und bauen auf der Funktion der Netzwerkprotokolle auf, ohne uns um die Transportschichten zu kümmern. Oft arbeitet man mit sogenannten Bibliotheken (libraries), bei denen einen Input und Output interessiert und die genaue Verarbeitung im Inneren überlässt man den Entwickler:innen. Es interessiert als die Dokumentation der Verwendung und nicht die Dokumentation des inneren Aufbaus. <br/>
+Nach dem Informatikdidaktiker Andreas Schwill gehören Black Boxen zum Prinzip der Modularisierung in der Informatik. <br/>
 
 <img src="images/Blackbox3D.png" width="500"><br/>
 
 Von Krauss - Eigenes Werk, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=37333449
+
+
 
 *** 
 ## Pair Programming 
