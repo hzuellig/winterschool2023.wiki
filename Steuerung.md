@@ -57,15 +57,23 @@ function draw() {
 
 **Praxis**
 
-Kombination von Transformationen und Black Box Audio Output. <br/><br/>
+Kombination von Transformationen und Black Box Audio Output. <br/>
 
-Beispiel, Manipulation der Drehung über die Lautstärke: https://editor.p5js.org/hzuellig/sketches/v0e7Fw5Lv
+Beispiel, Manipulation der Drehung über die Lautstärke: <br/>
+https://editor.p5js.org/hzuellig/sketches/v0e7Fw5Lv
 <br/>
 https://editor.p5js.org/hzuellig/sketches/Lcndw9vTz
 <br/>
 
-**Erweitert**
-http://www.see-this-sound.at/kompendium/text/35/2.html
+## Audio Klasse im eigenen Sketch einbinden
+Im index.html vom Sketch einbinden:
+
+```js
+<script src="https://cdn.jsdelivr.net/gh/hzuellig/winterschool2023/audio.js"></script>
+```
+<img src="images/audio_embedd.png" width="800"/>
+
+***
 
 <br/><br/>
 (*) https://p5js.org/examples/sound-mic-input.html
