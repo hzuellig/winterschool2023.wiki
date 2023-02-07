@@ -55,15 +55,6 @@ function draw() {
 }
 ```
 
-**Praxis**
-
-Kombination von Transformationen und Black Box Audio Output. <br/>
-
-Beispiel, Manipulation der Drehung über die Lautstärke: <br/>
-https://editor.p5js.org/hzuellig/sketches/v0e7Fw5Lv
-<br/>
-https://editor.p5js.org/hzuellig/sketches/Lcndw9vTz
-<br/>
 
 ## Audio Klasse im eigenen Sketch einbinden
 Im index.html vom Sketch einbinden:
@@ -72,6 +63,16 @@ Im index.html vom Sketch einbinden:
 <script src="https://cdn.jsdelivr.net/gh/hzuellig/winterschool2023/audio.js"></script>
 ```
 <img src="images/audio_embedd.png" width="800"/>
+
+## Praxis
+
+Kombination von Transformationen und Black Box Audio Output. <br/>
+
+Beispiel, Manipulation der Drehung über die Lautstärke: <br/>
+https://editor.p5js.org/hzuellig/sketches/v0e7Fw5Lv
+<br/>
+https://editor.p5js.org/hzuellig/sketches/Lcndw9vTz
+<br/>
 
 ***
 
